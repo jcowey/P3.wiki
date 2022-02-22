@@ -2,3 +2,9 @@
 * Contribution submitted in word processed file (.docx . pages .odt) to editorial board
   * This file is sent back to author(s) if improvements are suggested before being resent to the board
   * This process can be repeated as ofen as is necessary
+
+* Once the article has reached the stage that it is acceptable both to author(s) and editorial board, the 
+authors are asked to provide extra mark up
+  * various sections of the article have to be indicated
+  * any Greek, Latin, Coptic (or other languages) texts which are edited in the article should be transformed into EpiDoc using the Leiden+ system available in papyri.info
+  * the same transformation into Leiden+ is also required for any translations of the edited texts
