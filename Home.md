@@ -10,3 +10,8 @@
   * various sections of the article have to be indicated
   * any Greek, Latin, Coptic (or other languages) texts which are edited in the article should be transformed into EpiDoc using the Leiden+ system available in papyri.info
   * the same transformation into Leiden+ is also required for any translations of the edited texts
+
+### Conversion of the word processed articel to EpiDoc XML
+  * The article must now be saved in .docx format
+  * This is then uploaded to the sources folder in P3-processing. The upload must be committed.
+  * Now the transformations take place and the XML file is available in the articles folder
