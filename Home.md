@@ -3,7 +3,7 @@
 ### Writing the article and having it accepted
 * Contribution submitted in word processed file (.docx . pages .odt) to editorial board
   * This file is sent back to author(s) if improvements are suggested before being resent to the board
-  * This process can be repeated as often as is necessary
+  * This process can be repeated as often as is necessary until both parties are satisfied
 
 ### Further mark up of the article before final submission
 * Once the article has reached the stage that it is acceptable both to author(s) and editorial board, authors are asked to provide extra mark up
