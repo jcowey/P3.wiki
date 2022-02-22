@@ -1,7 +1,7 @@
 # Processes involved in the production of Pylon
 
 ### Writing the article and having it accepted
-* Contribution submitted in word processed file (.docx . pages .odt) to editorial board
+* A contribution is submitted in word processed file (.docx . pages .odt) to the editorial board
   * This file is sent back to author(s) if improvements are suggested before being resent to the board
   * This process can be repeated as often as is necessary until both parties are satisfied
 
