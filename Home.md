@@ -5,6 +5,7 @@
   * This file is sent back to author(s) if improvements are suggested before being resent to the board
   * This process can be repeated as often as is necessary
 
+### Further mark up of the article before final submission
 * Once the article has reached the stage that it is acceptable both to author(s) and editorial board, authors are asked to provide extra mark up
   * various sections of the article have to be indicated
   * any Greek, Latin, Coptic (or other languages) texts which are edited in the article should be transformed into EpiDoc using the Leiden+ system available in papyri.info
