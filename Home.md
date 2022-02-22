@@ -14,4 +14,9 @@
 ### Conversion of the word processed article to EpiDoc XML
   * The article must now be saved in .docx format
   * This is then uploaded to the sources folder in P3-processing. The upload must be committed.
-  * Now the transformations take place and the XML file is available in the articles folder
+  * Now the transformations take place and the XML file is available in the articles folder (about 60 seconds)
+
+### Transferring the XML to gitlab (UB Heidelberg) repository of the Papyrological Publishing Platform
+  * The XML file is now uploaded to the epidoc folder of the repository files
+  * The transformation of the XML file into both HTML and PDF now takes place (usually less than 20 seconds)
+  * At this stage corrections can be made directly to the XML and committed with more or less instanteous visibility
