@@ -20,3 +20,8 @@
   * The XML file is now uploaded to the epidoc folder of the repository files
   * The transformation of the XML file into both HTML and PDF now takes place (usually less than 20 seconds)
   * At this stage corrections can be made directly to the XML and committed with more or less instanteous visibility
+
+### Images
+  * Images of papyri should be provided by the authors on submission of the article.
+  * Images, which are to appear in the HTML version of the article, are uploaded to heidICON
+    * Any changes that are made to images should be done by the author. These new versions will have to replace the previous ones in heidICON.
